@@ -9,11 +9,11 @@ Based in Singapore 🇸🇬 · Experimenting with side projects and exploring th
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,react,ts,nextjs,tailwind,aws,flutter,firebase,opencv&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,nextjs,tailwind,aws,flutter,firebase,opencv&theme=light" alt="Java, Spring, React, TypeScript, Next.js, Tailwind CSS, AWS, Flutter, Firebase, OpenCV" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Creact%2Cts%2Cnextjs%2Ctailwind%2Caws%2Cflutter%2Cfirebase%2Copencv&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java%2Cspring%2Creact%2Cts%2Cnextjs%2Ctailwind%2Caws%2Cflutter%2Cfirebase%2Copencv&theme=light" alt="Java, Spring, React, TypeScript, Next.js, Tailwind CSS, AWS, Flutter, Firebase, OpenCV" />
 </picture>
 
-<br/><br/>
+<br/>
 
 <a href="https://yehsweekhim.github.io"><img src="https://img.shields.io/badge/More_about_me-F78FB3?style=for-the-badge&logo=githubpages&logoColor=white" alt="More about me" /></a>
 <a href="https://www.linkedin.com/in/yeh-swee-khim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
