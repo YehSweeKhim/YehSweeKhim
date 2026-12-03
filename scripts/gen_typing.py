@@ -6,7 +6,7 @@ LINES = [
     "Full-stack software engineer",
     "Probably building software...",
     "...& chasing good food",
-    "5+ years building web & cloud apps",
+    "Building web & cloud apps",
 ]
 FONT_SIZE = 26
 CW = 15.6          # forced width per character (textLength keeps it exact on every font)

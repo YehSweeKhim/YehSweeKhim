@@ -4,7 +4,7 @@
 
 <br/>
 
-Based in Singapore 🇸🇬 · Experimenting with side projects and exploring the world beyond the screen.
+Based in Singapore 🇸🇬 · Writing code, collecting experiences, figuring things out along the way ⸜(˶˃ ᵕ ˂˶)⸝✿
 
 <br/>
 
