@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Swee Khim. Full-stack software engineer, probably building software and chasing good food." />
+<a href="https://yehsweekhim.github.io"><img src="./assets/banner.svg" width="100%" alt="Hi, I'm Swee Khim. Full-stack software engineer, probably building software and chasing good food." /></a>
 
 <br/>
 
