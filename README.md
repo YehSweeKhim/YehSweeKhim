@@ -1,0 +1,21 @@
+<div align="center">
+
+<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Swee Khim. Full-stack software engineer, probably building software and chasing good food." />
+
+<br/>
+
+Based in Singapore 🇸🇬 · Experimenting with side projects and exploring the world beyond the screen.
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,react,ts,nextjs,tailwind,aws,flutter,firebase,opencv&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,nextjs,tailwind,aws,flutter,firebase,opencv&theme=light" alt="Java, Spring, React, TypeScript, Next.js, Tailwind CSS, AWS, Flutter, Firebase, OpenCV" />
+</picture>
+
+<br/><br/>
+
+<a href="https://yehsweekhim.github.io"><img src="https://img.shields.io/badge/More_about_me-F78FB3?style=for-the-badge&logo=githubpages&logoColor=white" alt="More about me" /></a>
+<a href="https://www.linkedin.com/in/yeh-swee-khim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+</div>
